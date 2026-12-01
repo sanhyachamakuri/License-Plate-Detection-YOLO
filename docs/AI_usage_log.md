@@ -163,6 +163,25 @@ I created a public GitHub repository for the group project, uploaded the project
 
 ---
 
+### 10. Final Project Review and Preparation
+
+**Tool Used:** ChatGPT (OpenAI)
+
+**Questions / Assistance Requested:**
+- Requested guidance on the Final Build project requirements and grading rubric.
+- Asked for help identifying completed and remaining project tasks.
+- Requested explanations of previously completed model training, testing, and evaluation.
+- Asked for assistance reviewing successful and unsuccessful detection examples.
+- Requested guidance on preparing the final project documentation and presentation.
+
+**What I Learned:**
+
+I learned how to review a working computer vision proof of concept, understand model performance, identify limitations, and organize the required materials for final submission.
+
+**How I Applied It:**
+
+I reviewed the existing GitHub repository, trained YOLO model, final Colab notebook, and detection result images. I used the guidance to identify the remaining final project requirements while preserving previously completed technical work and avoiding unnecessary model retraining.
+
 ## Overall Reflection
 
 AI was used as a learning and support tool throughout the project. It helped me understand unfamiliar concepts, break the project into smaller steps, troubleshoot issues, and interpret the outputs produced by Google Colab and YOLO.
