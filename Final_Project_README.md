@@ -1,0 +1,268 @@
+# License Plate Detection Using YOLO
+
+## ITAI 1378 – Final Project: The Build (Proof of Concept)
+
+**Team Name:** Bounding Box Crew  
+**Project:** License Plate Detection Using YOLO  
+**Tier:** Tier 1 – Core Computer Vision Project  
+**Task:** Object Detection
+
+## Team Members
+
+- Sandhya Chamakuri
+- Keichara Opara
+- Dulce Zuniga
+
+---
+
+## 1. Project Overview
+
+This project implements a working computer vision system that automatically detects vehicle license plates in images using a trained YOLOv8n object detection model.
+
+The system identifies the location of a license plate and displays a bounding box with a confidence score.
+
+The project focuses on license plate detection rather than license plate text recognition or OCR.
+
+---
+
+## 2. Problem Statement
+
+Manually identifying license plates in large numbers of vehicle images can be time-consuming.
+
+Automated license plate detection can provide a foundation for applications such as parking management, traffic monitoring, and vehicle identification systems.
+
+---
+
+## 3. Implemented Solution
+
+The trained YOLOv8n model processes vehicle images and predicts the location of license plates.
+
+### System Workflow
+
+Vehicle Image → Trained YOLOv8n Model → License Plate Detection → Bounding Box and Confidence Score
+
+### Technologies Used
+
+- Python
+- Google Colab
+- Ultralytics YOLO
+- YOLOv8n
+- OpenCV
+- NVIDIA T4 GPU
+- GitHub
+
+---
+
+## 4. Dataset Information
+
+| Dataset Property | Details |
+|---|---|
+| Total images | 1,695 |
+| Training images | 1,526 |
+| Validation images | 169 |
+| Number of classes | 1 |
+| Class name | license_plate |
+| Annotation format | YOLO bounding boxes |
+
+The dataset structure, image-label pairs, and sample annotations were inspected before model training.
+
+Additional information is available in [Dataset Documentation](data/README.md).
+
+---
+
+## 5. Model Training
+
+A pretrained YOLOv8n model was customized using the labeled license plate dataset.
+
+### Training Configuration
+
+| Parameter | Configuration |
+|---|---|
+| Model | YOLOv8n |
+| Epochs | 20 |
+| Image size | 640 × 640 |
+| Batch size | 16 |
+| GPU | NVIDIA T4 |
+
+The trained model was saved for future inference and testing without repeating the training process.
+
+---
+
+## 6. How to Run the Project
+
+1. Open the project notebook from the notebooks folder in Google Colab.
+2. Install the required Python libraries.
+3. Download the trained model from the models folder.
+4. Upload the trained model and a vehicle image to Google Colab.
+5. Load the trained YOLO model.
+6. Run the prediction.
+7. View the detected license plate bounding box and confidence score.
+
+### Install Ultralytics in Google Colab
+
+```python
+!pip install ultralytics
+```
+
+### Example Inference Code
+
+```python
+from ultralytics import YOLO
+
+model = YOLO("best (1).pt")
+
+results = model.predict(
+    source="test_image.jpg",
+    save=True
+)
+
+results[0].show()
+```
+
+The trained model and test image must be available at the specified paths. Replace the example image filename with the actual uploaded image filename.
+
+---
+
+## 7. Model Evaluation
+
+The trained model was evaluated using the validation dataset.
+
+The evaluation includes:
+
+- Precision
+- Recall
+- mAP50
+- mAP50-95
+- Visual inspection of detections
+- Successful and unsuccessful detection examples
+
+The final numerical evaluation results will be documented after verification against the saved notebook output.
+
+---
+
+## 8. Successful and Unsuccessful Detections
+
+The model successfully detected license plates in multiple vehicle images.
+
+### Successful Detection
+
+![License Plate Detection](results/license_plate_detection_result.jpg)
+
+### Multiple Detection Examples
+
+![Multiple Results](results/license_plate_six_results.png)
+
+### Success and Failure Cases
+
+![Success and Failure Cases](results/license_plate_success_failure_cases.png)
+
+The sample results include both successful detections and a missed detection.
+
+Small license plates, difficult viewing angles, poor lighting, and low image quality are potential limitations that require further testing.
+
+---
+
+## 9. Challenges and Solutions
+
+### Dataset Configuration
+
+The dataset paths needed to be configured for Google Colab.
+
+**Solution:** Created a compatible YAML configuration file.
+
+### Google Colab Runtime
+
+Runtime restarts could cause temporary files to be lost.
+
+**Solution:** Saved important files and trained model weights in persistent storage.
+
+### Detection Limitations
+
+The model did not successfully detect every license plate in the reviewed examples.
+
+Future improvements could include more diverse training images and additional testing under challenging conditions.
+
+---
+
+## 10. Progress from Blueprint to Final Build
+
+The project progressed from an initial computer vision proposal to a working license plate detection prototype.
+
+Completed technical milestones include:
+
+- Dataset preparation and verification
+- YOLO environment setup
+- Pretrained model testing
+- Custom model training
+- Model evaluation
+- Successful and unsuccessful detection analysis
+- Saving trained model weights
+- Organizing project files in GitHub
+
+The project maintained its original Tier 1 scope by focusing on a single computer vision task using one object detection model.
+
+---
+
+## 11. Lessons Learned
+
+This project provided practical experience with:
+
+- Computer vision and object detection
+- YOLO dataset preparation
+- GPU-based model training
+- Model evaluation metrics
+- Testing and troubleshooting
+- Understanding model limitations
+- GitHub project documentation
+
+The project also demonstrated the importance of evaluating both successful and unsuccessful predictions instead of relying only on numerical performance metrics.
+
+---
+
+## 12. Future Improvements
+
+- Include more challenging license plate images.
+- Improve detection under low-light conditions.
+- Test the model on additional unseen images.
+- Explore real-time video detection.
+- Explore OCR for license plate text recognition as a future extension.
+
+---
+
+## 13. Project Files
+
+- [Project Notebooks](notebooks/)
+- [Trained Model](models/)
+- [Dataset Documentation](data/)
+- [Detection Results](results/)
+- [AI Usage Log](docs/AI_usage_log.md)
+- [Original Midterm Documentation](README.md)
+
+---
+
+## 14. AI Usage
+
+ChatGPT was used as a learning and development support tool for understanding requirements, troubleshooting, interpreting results, and organizing documentation.
+
+Detailed AI usage information is available in the [AI Usage Log](docs/AI_usage_log.md).
+
+---
+
+## 15. Demo Video and Presentation
+
+- Working demo video: Pending recording and upload.
+- Final presentation: Pending completion and upload.
+
+---
+
+## 16. Project Status
+
+The technical implementation of the license plate detection proof of concept is complete.
+
+The remaining tasks are final evaluation verification, presentation preparation, video recording, and final submission.
+
+---
+
+## GitHub Repository
+
+https://github.com/sanhyachamakuri/License-Plate-Detection-YOLO
