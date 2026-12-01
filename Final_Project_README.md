@@ -55,6 +55,20 @@ Vehicle Image → Trained YOLOv8n Model → License Plate Detection → Bounding
 
 ## 4. Dataset Information
 
+### Dataset Source
+
+- Source: Kaggle
+- Dataset Name: License Plate Dataset
+- Dataset Identifier: ronakgohil/license-plate-dataset
+- Download Method: KaggleHub
+- Dataset Link: https://www.kaggle.com/datasets/ronakgohil/license-plate-dataset
+
+The dataset contains vehicle images with existing license plate annotations in YOLO bounding-box format.
+
+### Dataset Summary
+
+
+
 | Dataset Property | Details |
 |---|---|
 | Total images | 1,695 |
