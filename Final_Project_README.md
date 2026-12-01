@@ -125,20 +125,35 @@ The trained model and test image must be available at the specified paths. Repla
 
 ## 7. Model Evaluation
 
-The trained model was evaluated using the validation dataset.
+The trained YOLOv8n model was evaluated using 169 validation images containing 169 labeled license plate instances.
 
-The evaluation includes:
+### Final Model Evaluation Results
 
-- Precision
-- Recall
-- mAP50
-- mAP50-95
-- Visual inspection of detections
-- Successful and unsuccessful detection examples
+| Metric | Value | Percentage |
+|---|---|---|
+| Precision | 0.9873 | 98.73% |
+| Recall | 0.9882 | 98.82% |
+| mAP50 | 0.9939 | 99.39% |
+| mAP50-95 | 0.8674 | 86.74% |
 
-The final numerical evaluation results will be documented after verification against the saved notebook output.
+### Processing Speed
 
----
+- Preprocessing: 1.5 ms per image
+- Inference: 5.5 ms per image
+- Postprocessing: 2.2 ms per image
+- GPU: NVIDIA Tesla T4
+
+### Results Analysis
+
+The evaluation results demonstrate strong license plate detection performance on the validation dataset.
+
+The high precision and recall indicate that most predicted detections were correct and most labeled license plates were successfully detected.
+
+The mAP50 score of 99.39% demonstrates strong detection performance, while the mAP50-95 score of 86.74% indicates room for improvement in precise bounding-box localization.
+
+These results were obtained from Step 18 of the completed project notebook. Performance on completely unseen real-world datasets has not yet been established.
+
+
 
 ## 8. Successful and Unsuccessful Detections
 
