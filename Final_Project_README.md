@@ -151,7 +151,22 @@ The high precision and recall indicate that most predicted detections were corre
 
 The mAP50 score of 99.39% demonstrates strong detection performance, while the mAP50-95 score of 86.74% indicates room for improvement in precise bounding-box localization.
 
-These results were obtained from Step 18 of the completed project notebook. Performance on completely unseen real-world datasets has not yet been established.
+These results were obtained from Step 18 of the completed project notebook. Performance on completely unseen real-world datasets has not yet been established.### Blueprint Targets vs. Final Results
+
+### Blueprint Targets vs. Final Results
+
+| Metric | Blueprint Target | Final Result | Status |
+|---|---|---|---|
+| Precision | >= 90% | 98.73% | Achieved |
+| Recall | >= 90% | 98.82% | Achieved |
+| mAP50 | >= 90% | 99.39% | Achieved |
+| mAP50-95 | Not specified | 86.74% | Measured |
+
+The final trained YOLOv8n model exceeded all three numerical success targets established in the original Midterm Blueprint.
+
+Precision exceeded the target by 8.73 percentage points, recall by 8.82 percentage points, and mAP50 by 9.39 percentage points.
+
+Although all three numerical targets were achieved, missed detections remain possible under challenging conditions. Additional testing on unseen images is recommended.
 
 
 
