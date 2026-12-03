@@ -11,7 +11,6 @@
 
 - Sandhya Chamakuri
 - Keichara Opara
-- Dulce Zuniga
 
 ---
 
