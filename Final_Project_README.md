@@ -313,3 +313,9 @@ https://drive.google.com/file/d/1NqIu98LjqKcnVqo9FNlVC7AfIGayO2lh/view?usp=drive
 ## 18. GitHub Repository
 
 https://github.com/sanhyachamakuri/License-Plate-Detection-YOLO
+
+## 19. Final Presentation Video
+
+https://drive.google.com/file/d/1EStEVoCRmcRIQgAfg_QAD2duITDut_b3/view?ts=6b12289b
+
+---
