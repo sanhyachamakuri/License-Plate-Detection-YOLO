@@ -302,10 +302,14 @@ Detailed AI usage information is available in the [AI Usage Log](docs/AI_usage_l
 
 The technical implementation of the license plate detection proof of concept is complete.
 
-The remaining tasks are final evaluation verification, presentation preparation, video recording, and final submission.
+The model training, evaluation, and working demo video
+have been completed. The final presentation and submission
+are pending.
 
----
+## 17. Working Demo Video
 
-## GitHub Repository
+https://drive.google.com/file/d/1NqIu98LjqKcnVqo9FNlVC7AfIGayO2lh/view?usp=drivesdk
+
+## 18. GitHub Repository
 
 https://github.com/sanhyachamakuri/License-Plate-Detection-YOLO
